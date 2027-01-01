@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light dark;
+  --link: light-dark(#8a2340, #6fd6ab);
+  --muted: light-dark(#665a5e, #c0adb1);
+  font: 1.0625rem/1.6 'Segoe UI', system-ui, sans-serif;
+  color: light-dark(#1f1a1d, #f7ebe3);
+  background: light-dark(#fffdfa, #2a0f18);
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+
+h1,
+h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 2em 0 0.4em;
+  font-size: 1.3rem;
+}
+
+.meta {
+  color: var(--muted);
+}
+
+li {
+  margin: 0.5em 0;
+}
+
+a {
+  color: var(--link);
+}
